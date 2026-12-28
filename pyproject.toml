@@ -31,6 +31,8 @@ packages = [
     "antpat",
     "antpat.io",
     "antpat.reps",
+    "antpat.reps.sphgridfun",
+    "antpat.reps.vsharm",
     "antpat.scripts",
 ]
 #scripts-files = ['antpat/scripts/viewFFpat.py', 'antpat/scripts/viewJonespat.py', 'antpat/scripts/viewJonespat_dual.py']
